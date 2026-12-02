@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-01T14:40:01.201Z",
-  "totalCount": 155,
-  "fetchedCount": 155,
+  "generatedAt": "2026-12-02T20:24:51.567Z",
+  "totalCount": 156,
+  "fetchedCount": 156,
   "summary": {
     "uniqueCompanies": 2,
     "uniqueCountries": 12,
-    "uniqueIngredients": 133,
+    "uniqueIngredients": 134,
     "topCompanies": [
       {
         "name": "㈜하이플",
-        "count": 154
+        "count": 155
       },
       {
         "name": "하이플생명과학(주)",
@@ -23,7 +23,7 @@
       },
       {
         "name": "중국",
-        "count": 70
+        "count": 71
       },
       {
         "name": "대만",
@@ -101,6 +101,17 @@
       }
     ],
     "recent": [
+      {
+        "DMF_PERMIT_NO": "수30-13-ND",
+        "INGR_KOR_NAME": "지르코늄사이클로규산나트륨",
+        "ENTP_NAME": "㈜하이플",
+        "MNFCTR_NAME": "Zhejiang Haoge Pharmaceutical Co., Ltd.",
+        "MNFCTR_PLACE": "No. 518, High & New West 1st Road, Tongxiang Economic Development Zone, Tongxiag City, Jiaxing City, Zhejiang Province, P.R. China",
+        "MANUF_COUNTRY_CODE_NM": "중국",
+        "DMF_PERMIT_DATE": "2026-12-01",
+        "BIZRNO": "4338600179",
+        "NOTICE_CODE": "신물질"
+      },
       {
         "DMF_PERMIT_NO": "20251128-129-H-456-66(1)",
         "INGR_KOR_NAME": "클로피도그렐황산수소염",
@@ -307,17 +318,6 @@
         "MNFCTR_PLACE": " A-1, 401,402 & 403, GIDC., ANKLESHWAR, DIST-BHARUCH, GUJARAT STATE, INDIA",
         "MANUF_COUNTRY_CODE_NM": "인도",
         "DMF_PERMIT_DATE": "2026-05-15",
-        "BIZRNO": "4338600179",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "20241015-209-J-1903(1)",
-        "INGR_KOR_NAME": "노메게스트롤아세테이트",
-        "ENTP_NAME": "㈜하이플",
-        "MNFCTR_NAME": "Sicor Societa' Italiana Corticosteroidi S.R.L,Valdepharm ",
-        "MNFCTR_PLACE": "Tenuta S. Alessandro 13048 Santhia (VC), Italy,Parc Industriel d'Incarville, Parc de la Fringale, CS 10606 Val De Reuil (Cedex) 27106, France",
-        "MANUF_COUNTRY_CODE_NM": "이탈리아,프랑스",
-        "DMF_PERMIT_DATE": "2026-05-07",
         "BIZRNO": "4338600179",
         "NOTICE_CODE": "별표1"
       }
@@ -2028,6 +2028,17 @@
       "DMF_PERMIT_DATE": "2026-11-24",
       "BIZRNO": "4338600179",
       "NOTICE_CODE": "별표1"
+    },
+    {
+      "DMF_PERMIT_NO": "수30-13-ND",
+      "INGR_KOR_NAME": "지르코늄사이클로규산나트륨",
+      "ENTP_NAME": "㈜하이플",
+      "MNFCTR_NAME": "Zhejiang Haoge Pharmaceutical Co., Ltd.",
+      "MNFCTR_PLACE": "No. 518, High & New West 1st Road, Tongxiang Economic Development Zone, Tongxiag City, Jiaxing City, Zhejiang Province, P.R. China",
+      "MANUF_COUNTRY_CODE_NM": "중국",
+      "DMF_PERMIT_DATE": "2026-12-01",
+      "BIZRNO": "4338600179",
+      "NOTICE_CODE": "신물질"
     }
   ]
 }
