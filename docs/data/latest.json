@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T09:59:33.551Z",
-  "totalCount": 156,
-  "fetchedCount": 156,
+  "generatedAt": "2026-12-10T13:19:37.814Z",
+  "totalCount": 157,
+  "fetchedCount": 157,
   "summary": {
     "uniqueCompanies": 2,
     "uniqueCountries": 12,
@@ -9,7 +9,7 @@
     "topCompanies": [
       {
         "name": "㈜하이플",
-        "count": 155
+        "count": 156
       },
       {
         "name": "하이플생명과학(주)",
@@ -19,7 +19,7 @@
     "topCountries": [
       {
         "name": "인도",
-        "count": 75
+        "count": 76
       },
       {
         "name": "중국",
@@ -101,6 +101,17 @@
       }
     ],
     "recent": [
+      {
+        "DMF_PERMIT_NO": "20260401-211-J-2146(3)",
+        "INGR_KOR_NAME": "미녹시딜",
+        "ENTP_NAME": "㈜하이플",
+        "MNFCTR_NAME": "Malladi Drugs & Pharmaceuticals Limited ",
+        "MNFCTR_PLACE": "Unit-5, Plot No: 49, 50, 55 & 56, IDA, Gajulamandyam, Attur (P.O), Rnigunta-517 520, Tirupati District, Andhra Pradesh, India",
+        "MANUF_COUNTRY_CODE_NM": "인도",
+        "DMF_PERMIT_DATE": "2026-12-09",
+        "BIZRNO": "4338600179",
+        "NOTICE_CODE": ""
+      },
       {
         "DMF_PERMIT_NO": "수30-13-ND",
         "INGR_KOR_NAME": "지르코늄사이클로규산나트륨",
@@ -307,17 +318,6 @@
         "MNFCTR_PLACE": "Yanhai Industrial Zone, Linhai, Zhejiang 317016, China",
         "MANUF_COUNTRY_CODE_NM": "중국",
         "DMF_PERMIT_DATE": "2026-05-19",
-        "BIZRNO": "4338600179",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "20220411-211-J-1178(6)",
-        "INGR_KOR_NAME": "니코틴산아미드",
-        "ENTP_NAME": "㈜하이플",
-        "MNFCTR_NAME": "Amsal Chem Pvt. Ltd.",
-        "MNFCTR_PLACE": " A-1, 401,402 & 403, GIDC., ANKLESHWAR, DIST-BHARUCH, GUJARAT STATE, INDIA",
-        "MANUF_COUNTRY_CODE_NM": "인도",
-        "DMF_PERMIT_DATE": "2026-05-15",
         "BIZRNO": "4338600179",
         "NOTICE_CODE": "별표1"
       }
@@ -2039,6 +2039,17 @@
       "DMF_PERMIT_DATE": "2026-12-01",
       "BIZRNO": "4338600179",
       "NOTICE_CODE": "신물질"
+    },
+    {
+      "DMF_PERMIT_NO": "20260401-211-J-2146(3)",
+      "INGR_KOR_NAME": "미녹시딜",
+      "ENTP_NAME": "㈜하이플",
+      "MNFCTR_NAME": "Malladi Drugs & Pharmaceuticals Limited ",
+      "MNFCTR_PLACE": "Unit-5, Plot No: 49, 50, 55 & 56, IDA, Gajulamandyam, Attur (P.O), Rnigunta-517 520, Tirupati District, Andhra Pradesh, India",
+      "MANUF_COUNTRY_CODE_NM": "인도",
+      "DMF_PERMIT_DATE": "2026-12-09",
+      "BIZRNO": "4338600179",
+      "NOTICE_CODE": ""
     }
   ]
 }
