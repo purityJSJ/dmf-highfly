@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T13:19:37.814Z",
+  "generatedAt": "2026-12-11T13:55:44.854Z",
   "totalCount": 157,
   "fetchedCount": 157,
   "summary": {
@@ -110,7 +110,7 @@
         "MANUF_COUNTRY_CODE_NM": "인도",
         "DMF_PERMIT_DATE": "2026-12-09",
         "BIZRNO": "4338600179",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
         "DMF_PERMIT_NO": "수30-13-ND",
@@ -2049,7 +2049,7 @@
       "MANUF_COUNTRY_CODE_NM": "인도",
       "DMF_PERMIT_DATE": "2026-12-09",
       "BIZRNO": "4338600179",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "별표1"
     }
   ]
 }
