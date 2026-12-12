@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-11T13:55:44.854Z",
-  "totalCount": 157,
-  "fetchedCount": 157,
+  "generatedAt": "2026-12-12T13:53:35.503Z",
+  "totalCount": 159,
+  "fetchedCount": 159,
   "summary": {
     "uniqueCompanies": 2,
     "uniqueCountries": 12,
-    "uniqueIngredients": 134,
+    "uniqueIngredients": 136,
     "topCompanies": [
       {
         "name": "㈜하이플",
-        "count": 156
+        "count": 158
       },
       {
         "name": "하이플생명과학(주)",
@@ -23,7 +23,7 @@
       },
       {
         "name": "중국",
-        "count": 71
+        "count": 74
       },
       {
         "name": "대만",
@@ -101,6 +101,28 @@
       }
     ],
     "recent": [
+      {
+        "DMF_PERMIT_NO": "20261211-209-J-2354",
+        "INGR_KOR_NAME": "히드로코르티손숙시네이트나트륨",
+        "ENTP_NAME": "㈜하이플",
+        "MNFCTR_NAME": "Henan Lihua Pharmaceutical Co., Ltd.,Henan Lihua Pharmaceutical Co., Ltd.",
+        "MNFCTR_PLACE": "No.1, Northwest corner of Jingzhong Road and Xinglong Road, Tangyin Hi-Tech Zone, Anyang, Henan, China,Middle of Huanghe Street, Anyang Hi-Tech Industry Development Zone 455000, China",
+        "MANUF_COUNTRY_CODE_NM": "중국,중국",
+        "DMF_PERMIT_DATE": "2026-12-11",
+        "BIZRNO": "4338600179",
+        "NOTICE_CODE": ""
+      },
+      {
+        "DMF_PERMIT_NO": "20250305-211-J-1762(A)",
+        "INGR_KOR_NAME": "리보플라빈",
+        "ENTP_NAME": "㈜하이플",
+        "MNFCTR_NAME": "Hubei Guangji Pharmaceutical Co., Ltd",
+        "MNFCTR_PLACE": "B area of Dajin Guangji pharmaceutical Bio-Industry Park, Wuxue City, Hubei Province",
+        "MANUF_COUNTRY_CODE_NM": "중국",
+        "DMF_PERMIT_DATE": "2026-12-11",
+        "BIZRNO": "4338600179",
+        "NOTICE_CODE": ""
+      },
       {
         "DMF_PERMIT_NO": "20260401-211-J-2146(3)",
         "INGR_KOR_NAME": "미녹시딜",
@@ -298,28 +320,6 @@
         "DMF_PERMIT_DATE": "2026-06-02",
         "BIZRNO": "4338600179",
         "NOTICE_CODE": "신물질"
-      },
-      {
-        "DMF_PERMIT_NO": "20190220-209-J-215(14)",
-        "INGR_KOR_NAME": "로수바스타틴칼슘(미분화)",
-        "ENTP_NAME": "㈜하이플",
-        "MNFCTR_NAME": "MSN Laboratories Private Limited",
-        "MNFCTR_PLACE": "Sy. No. 317, 320, 321, 322, 323, 604 & 605, Rudraram(Village), Patancheru(Mandal), Sangareddy District, Pin code : 502 329, Telangana, India. ",
-        "MANUF_COUNTRY_CODE_NM": "인도",
-        "DMF_PERMIT_DATE": "2026-05-22",
-        "BIZRNO": "4338600179",
-        "NOTICE_CODE": "별표1"
-      },
-      {
-        "DMF_PERMIT_NO": "20260519-210-J-2206",
-        "INGR_KOR_NAME": "이오딕산올",
-        "ENTP_NAME": "㈜하이플",
-        "MNFCTR_NAME": "Zhejiang Haizhou Pharmaceutical Co., Ltd.",
-        "MNFCTR_PLACE": "Yanhai Industrial Zone, Linhai, Zhejiang 317016, China",
-        "MANUF_COUNTRY_CODE_NM": "중국",
-        "DMF_PERMIT_DATE": "2026-05-19",
-        "BIZRNO": "4338600179",
-        "NOTICE_CODE": "별표1"
       }
     ]
   },
@@ -2050,6 +2050,28 @@
       "DMF_PERMIT_DATE": "2026-12-09",
       "BIZRNO": "4338600179",
       "NOTICE_CODE": "별표1"
+    },
+    {
+      "DMF_PERMIT_NO": "20250305-211-J-1762(A)",
+      "INGR_KOR_NAME": "리보플라빈",
+      "ENTP_NAME": "㈜하이플",
+      "MNFCTR_NAME": "Hubei Guangji Pharmaceutical Co., Ltd",
+      "MNFCTR_PLACE": "B area of Dajin Guangji pharmaceutical Bio-Industry Park, Wuxue City, Hubei Province",
+      "MANUF_COUNTRY_CODE_NM": "중국",
+      "DMF_PERMIT_DATE": "2026-12-11",
+      "BIZRNO": "4338600179",
+      "NOTICE_CODE": ""
+    },
+    {
+      "DMF_PERMIT_NO": "20261211-209-J-2354",
+      "INGR_KOR_NAME": "히드로코르티손숙시네이트나트륨",
+      "ENTP_NAME": "㈜하이플",
+      "MNFCTR_NAME": "Henan Lihua Pharmaceutical Co., Ltd.,Henan Lihua Pharmaceutical Co., Ltd.",
+      "MNFCTR_PLACE": "No.1, Northwest corner of Jingzhong Road and Xinglong Road, Tangyin Hi-Tech Zone, Anyang, Henan, China,Middle of Huanghe Street, Anyang Hi-Tech Industry Development Zone 455000, China",
+      "MANUF_COUNTRY_CODE_NM": "중국,중국",
+      "DMF_PERMIT_DATE": "2026-12-11",
+      "BIZRNO": "4338600179",
+      "NOTICE_CODE": ""
     }
   ]
 }
