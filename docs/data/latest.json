@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T13:53:35.503Z",
+  "generatedAt": "2026-12-13T11:57:32.370Z",
   "totalCount": 159,
   "fetchedCount": 159,
   "summary": {
@@ -110,7 +110,7 @@
         "MANUF_COUNTRY_CODE_NM": "중국,중국",
         "DMF_PERMIT_DATE": "2026-12-11",
         "BIZRNO": "4338600179",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
         "DMF_PERMIT_NO": "20250305-211-J-1762(A)",
@@ -121,7 +121,7 @@
         "MANUF_COUNTRY_CODE_NM": "중국",
         "DMF_PERMIT_DATE": "2026-12-11",
         "BIZRNO": "4338600179",
-        "NOTICE_CODE": ""
+        "NOTICE_CODE": "별표1"
       },
       {
         "DMF_PERMIT_NO": "20260401-211-J-2146(3)",
@@ -2060,7 +2060,7 @@
       "MANUF_COUNTRY_CODE_NM": "중국",
       "DMF_PERMIT_DATE": "2026-12-11",
       "BIZRNO": "4338600179",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "별표1"
     },
     {
       "DMF_PERMIT_NO": "20261211-209-J-2354",
@@ -2071,7 +2071,7 @@
       "MANUF_COUNTRY_CODE_NM": "중국,중국",
       "DMF_PERMIT_DATE": "2026-12-11",
       "BIZRNO": "4338600179",
-      "NOTICE_CODE": ""
+      "NOTICE_CODE": "별표1"
     }
   ]
 }
